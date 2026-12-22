@@ -2,6 +2,10 @@
 
 Notes reconstructed from repository history and final manifest versions. Dates identify the recorded version changes, not earlier published releases. The temporary 0.3.0/0.4.0 values in the architecture branch were explicitly corrected to 0.2.0 before merge; they are not separate releases here.
 
+## 5.0.0 (2026-12-22)
+
+All the kamoca plugins move to 5.0.0 together, so they share one number again. There is no 4.x. Nothing else changes from 3.0.0.
+
 ## 3.0.0 (2026-12-22)
 
 All the kamoca plugins move to 3.0.0 together. There is no 1.x or 2.x.
