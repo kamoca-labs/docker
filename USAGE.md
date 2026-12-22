@@ -58,7 +58,7 @@ nginx starts with HTTP/2 and HTTP/3. To check h3, curl must support it. The curl
 /docker:docker which Postgres version should I use?
 ```
 
-For a question on one topic, Claude reads only the reference of that topic in `skills/docker/references/` (for example, `https.md` or `versions.md`). It does not run create or tune.
+For a question on one topic, Claude reads only the reference of that topic in `skills/docker/references/` (for example, `environment/https.md` or `standard/versions.md`). It does not run create or tune.
 
 ## Adjust and optimize
 

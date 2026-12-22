@@ -1,5 +1,5 @@
 import { test } from 'node:test'
-import { allowed, denied, sandbox, VALID } from './helpers.ts'
+import { allowed, denied, sandbox, VALID } from '../helpers.ts'
 
 const RULE = 'service-name'
 

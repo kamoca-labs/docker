@@ -1,4 +1,4 @@
-import { composeContent, deny, entries, field, lines, readInput, services, values } from '../lib.ts'
+import { composeContent, deny, entries, field, lines, readInput, services, values } from '../../lib.ts'
 
 const LOCAL = /^(\.{1,2}(\/|$)|\/|~|\$\{)/
 

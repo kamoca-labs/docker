@@ -1,5 +1,5 @@
 import path from 'node:path'
-import { composeContent, composeRole, deny, type Entry, entries, field, readInput, services, targetPath } from '../lib.ts'
+import { composeContent, composeRole, deny, type Entry, entries, field, readInput, services, targetPath } from '../../lib.ts'
 
 const DOCKERFILE = /^docker\/[\w.-]+\/Dockerfile$/
 

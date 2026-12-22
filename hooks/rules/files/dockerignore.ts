@@ -1,6 +1,6 @@
 import fs from 'node:fs'
 import path from 'node:path'
-import { contentAfter, deny, readInput, targetPath } from '../lib.ts'
+import { contentAfter, deny, readInput, targetPath } from '../../lib.ts'
 
 const REQUIRED = ['**/.env', '.env.prod', '.git', '**/data', '**/certs']
 

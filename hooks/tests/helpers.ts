@@ -6,6 +6,13 @@ import path from 'node:path'
 
 const RULES = path.join(import.meta.dirname, '..', 'rules')
 
+export function rulePath(rule: string): string {
+  const found = fs.readdirSync(RULES, { recursive: true, withFileTypes: true })
+    .filter((entry) => entry.isFile() && entry.name === `${rule}.ts`)
+  assert.strictEqual(found.length, 1, `expected one file for rule ${rule}, found ${found.length}`)
+  return path.join(found[0].parentPath, found[0].name)
+}
+
 export const VALID = `name: dev-\${APP_NAME:-app}
 
 services:
@@ -53,7 +60,7 @@ export type Sandbox = {
 export function sandbox(): Sandbox {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'docker-hooks-'))
   const casesLog = path.join(dir, 'cases.jsonl')
-  const run = (rule: string, toolName: string, toolInput: ToolInput) => spawnSync('node', [path.join(RULES, `${rule}.ts`)], {
+  const run = (rule: string, toolName: string, toolInput: ToolInput) => spawnSync('node', [rulePath(rule)], {
     input: JSON.stringify({ tool_name: toolName, tool_input: toolInput, cwd: dir }),
     encoding: 'utf8',
     env: { ...process.env, HOOK_CASES_LOG: casesLog },

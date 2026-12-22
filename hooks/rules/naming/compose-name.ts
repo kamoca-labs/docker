@@ -1,4 +1,4 @@
-import { composeContent, composeRole, deny, entries, lines, readInput, targetPath } from '../lib.ts'
+import { composeContent, composeRole, deny, entries, lines, readInput, targetPath } from '../../lib.ts'
 
 const input = readInput()
 const role = composeRole(targetPath(input))

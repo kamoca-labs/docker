@@ -21,7 +21,7 @@ const cases: Case[] = JSON.parse(fs.readFileSync(path.join(import.meta.dirname, 
 function preToolRules(toolName: string): string[] {
   return (hooks.PreToolUse as HookGroup[])
     .filter((group) => new RegExp(`^(${group.matcher})$`).test(toolName))
-    .flatMap((group) => group.hooks.map((hook) => hook.command.match(/rules\/([\w-]+)\.ts/)![1]))
+    .flatMap((group) => group.hooks.map((hook) => hook.command.match(/rules\/(?:[\w-]+\/)*([\w-]+)\.ts/)![1]))
 }
 
 for (const useCase of cases) {

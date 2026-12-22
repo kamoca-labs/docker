@@ -1,4 +1,4 @@
-import { composeContent, deny, lines, readInput } from '../lib.ts'
+import { composeContent, deny, lines, readInput } from '../../lib.ts'
 
 const PROVIDED_BY_COMPOSE = new Set(['COMPOSE_PROJECT_NAME'])
 

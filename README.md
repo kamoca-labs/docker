@@ -42,13 +42,13 @@ The shared knowledge lives in reference files in `skills/docker/references/`. Th
 
 | Reference | Topic |
 |---|---|
-| `rules.md` | rules enforced by the hooks, the file layout and the split between base and environment |
-| `versions.md` | newest tag on Docker Hub and major version changes |
-| `development.md` | dev compose file, host user, data folders and the start command |
-| `hot-reload.md` | watch command for each stack and polling |
-| `production.md` | single multi-stage Dockerfile, dockerignore, prod compose and local prod test |
-| `https.md` | nginx with HTTP/2 and HTTP/3 and certificates |
-| `measure.md` | measurement of build, up, image, app and database |
+| `standard/rules.md` | rules enforced by the hooks, the file layout and the split between base and environment |
+| `standard/versions.md` | newest tag on Docker Hub and major version changes |
+| `environment/development.md` | dev compose file, host user, data folders and the start command |
+| `environment/hot-reload.md` | watch command for each stack and polling |
+| `environment/production.md` | single multi-stage Dockerfile, dockerignore, prod compose and local prod test |
+| `environment/https.md` | nginx with HTTP/2 and HTTP/3 and certificates |
+| `standard/measure.md` | measurement of build, up, image, app and database |
 
 `node scripts/skill-budget.ts` prints the skills that Claude sees and the sum of their description characters.
 
@@ -76,7 +76,7 @@ The hooks run on `Write` and `Edit` (on `Edit`, they check the file as it is aft
 plugins/docker/
 ├── .claude-plugin/plugin.json
 ├── skills/docker/SKILL.md   hub: routes to create, tune or ci
-├── skills/docker/references/<topic>.md   shared references, read by docker, create and tune
+├── skills/docker/references/<domain>/<topic>.md   shared references (environment, standard), read by docker, create and tune
 ├── skills/{create,tune,ci}/SKILL.md
 ├── skills/create/README.template.md   template of the docker/README.md of the project
 ├── skills/ci/gitlab-ci.yaml           template of .gitlab-ci.yml
@@ -86,5 +86,5 @@ plugins/docker/
 ├── skills/ci/deploy.template.sh       template of docker/deploy.sh
 ├── skills/tune/compare-config.sh      snapshot and diff of docker compose config
 ├── scripts/skill-budget.ts  skills visible to Claude and their description characters
-└── hooks/                   same structure as git: hooks.json, lib.ts, rules/, tests/
+└── hooks/                   hooks.json, lib.ts, rules/<domain>/, tests/<domain>/ (naming, files, service)
 ```

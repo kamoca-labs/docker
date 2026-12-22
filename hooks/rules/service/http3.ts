@@ -1,5 +1,5 @@
 import path from 'node:path'
-import { composeContent, contentAfter, deny, field, readInput, services, targetPath, values } from '../lib.ts'
+import { composeContent, contentAfter, deny, field, readInput, services, targetPath, values } from '../../lib.ts'
 
 const NGINX_CONF = /\.conf(\.template)?$/
 const MODERN_TLS: [RegExp, string][] = [

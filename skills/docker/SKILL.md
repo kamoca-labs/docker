@@ -26,10 +26,10 @@ The references are in the `references/` folder of this skill. Read only the refe
 
 | Reference | Topic |
 |---|---|
-| `references/rules.md` | rules enforced by the hooks, the file layout and the split between base and environment |
-| `references/versions.md` | newest tag on Docker Hub and major version changes |
-| `references/development.md` | dev compose file, host user, data folders and the start command |
-| `references/hot-reload.md` | watch command for each stack and polling |
-| `references/production.md` | single multi-stage Dockerfile, dockerignore, prod compose and local prod test |
-| `references/https.md` | nginx with HTTP/2 and HTTP/3 and certificates |
-| `references/measure.md` | measurement of build, up, image, app and database |
+| `references/standard/rules.md` | rules enforced by the hooks, the file layout and the split between base and environment |
+| `references/standard/versions.md` | newest tag on Docker Hub and major version changes |
+| `references/environment/development.md` | dev compose file, host user, data folders and the start command |
+| `references/environment/hot-reload.md` | watch command for each stack and polling |
+| `references/environment/production.md` | single multi-stage Dockerfile, dockerignore, prod compose and local prod test |
+| `references/environment/https.md` | nginx with HTTP/2 and HTTP/3 and certificates |
+| `references/standard/measure.md` | measurement of build, up, image, app and database |

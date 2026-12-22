@@ -1,5 +1,5 @@
 import { test } from 'node:test'
-import { allowed, BASE, denied, sandbox, VALID } from './helpers.ts'
+import { allowed, BASE, denied, sandbox, VALID } from '../helpers.ts'
 
 const RULE = 'dev-user'
 

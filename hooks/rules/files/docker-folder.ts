@@ -1,5 +1,5 @@
 import path from 'node:path'
-import { deny, readInput, targetPath } from '../lib.ts'
+import { deny, readInput, targetPath } from '../../lib.ts'
 
 const COMPOSE_FILE = /^(docker-)?compose(\.[\w-]+)?\.ya?ml$/
 const COMPOSE_NAMES = ['compose.yaml', 'compose.dev.yaml', 'compose.prod.yaml']

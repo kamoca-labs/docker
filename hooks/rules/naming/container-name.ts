@@ -1,6 +1,6 @@
 import fs from 'node:fs'
 import path from 'node:path'
-import { composeContent, composeRole, deny, field, readInput, services, targetPath, values } from '../lib.ts'
+import { composeContent, composeRole, deny, field, readInput, services, targetPath, values } from '../../lib.ts'
 
 const input = readInput()
 const file = targetPath(input)
