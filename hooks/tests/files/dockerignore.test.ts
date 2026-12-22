@@ -1,7 +1,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { test } from 'node:test'
-import { allowed, denied, sandbox } from './helpers.ts'
+import { allowed, denied, sandbox } from '../helpers.ts'
 
 const RULE = 'dockerignore'
 const IGNORE = '**/.env\n.env.prod\n.git\n**/data\n**/certs\nnode_modules\n'

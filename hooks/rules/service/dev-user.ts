@@ -1,4 +1,4 @@
-import { composeContent, composeRole, deny, field, readInput, services, targetPath, values } from '../lib.ts'
+import { composeContent, composeRole, deny, field, readInput, services, targetPath, values } from '../../lib.ts'
 
 const USER = /^\$\{UID:-\d+\}:\$\{GID:-\d+\}$/
 const READ_ONLY_OR_MEMORY = /:ro$|(^|\n)read_only\s*:\s*true\b|type\s*:\s*["']?tmpfs/

@@ -1,4 +1,4 @@
-import { composeContent, deny, readInput, services } from '../lib.ts'
+import { composeContent, deny, readInput, services } from '../../lib.ts'
 
 // Every service is named after its role (backend, database, cache, proxy), so a change of stack keeps the service, the container and the hosts in the URLs.
 // An abbreviation hides the role, so the hook asks for the full word.

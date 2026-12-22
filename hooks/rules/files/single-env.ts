@@ -1,5 +1,5 @@
 import path from 'node:path'
-import { composeContent, composeRole, deny, field, readInput, services, targetPath, values } from '../lib.ts'
+import { composeContent, composeRole, deny, field, readInput, services, targetPath, values } from '../../lib.ts'
 
 const ENV_FILES = { base: [], dev: ['.env', './.env'], prod: ['.env.prod', './.env.prod'] }
 

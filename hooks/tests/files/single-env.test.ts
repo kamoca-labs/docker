@@ -1,5 +1,5 @@
 import { test } from 'node:test'
-import { allowed, BASE, denied, sandbox, VALID } from './helpers.ts'
+import { allowed, BASE, denied, sandbox, VALID } from '../helpers.ts'
 
 const RULE = 'single-env'
 const LONG = 'env_file:\n      - path: ./.env\n        required: false'

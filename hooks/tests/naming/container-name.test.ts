@@ -1,7 +1,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { test } from 'node:test'
-import { allowed, BASE, denied, sandbox, VALID } from './helpers.ts'
+import { allowed, BASE, denied, sandbox, VALID } from '../helpers.ts'
 
 const RULE = 'container-name'
 
