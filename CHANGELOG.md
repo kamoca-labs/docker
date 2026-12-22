@@ -2,6 +2,16 @@
 
 Notes reconstructed from repository history and final manifest versions. Dates identify the recorded version changes, not earlier published releases. The temporary 0.3.0/0.4.0 values in the architecture branch were explicitly corrected to 0.2.0 before merge; they are not separate releases here.
 
+## 3.0.0 (2026-12-22)
+
+All the kamoca plugins move to 3.0.0 together. There is no 1.x or 2.x.
+
+### Changes
+
+- The hook rules and their tests are in folders by domain: `hooks/rules/<domain>/` and `hooks/tests/<domain>/`, with the domains `naming`, `files` and `service`. Run the tests with `node --test 'hooks/tests/**/*.test.ts'`.
+- The references are in `skills/docker/references/environment/` and `skills/docker/references/standard/`.
+- Rule names, messages and behavior do not change.
+
 ## 0.5.0 (2026-11-09)
 
 ### Breaking changes
